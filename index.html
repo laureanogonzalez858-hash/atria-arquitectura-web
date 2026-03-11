@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Atria Arquitectura — Estudio de arquitectura y construcción en Trelew, Chubut, Patagonia Argentina. Diseño arquitectónico, dirección de obra y consultoría.">
+  <title>Atria Arquitectura | Estudio de Arquitectura en Patagonia</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Cursor personalizado (solo desktop) -->
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" aria-hidden="true"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <img src="assets/logo-atria.jpg" alt="Atria" class="loader-logo">
+  </div>
+
+  <!-- Navegación -->
+  <header class="header" id="header">
+    <nav class="nav">
+      <a href="#hero" class="nav-logo">
+        <img src="assets/logo-atria.jpg" alt="Atria Arquitectura" class="nav-logo-img">
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+        <li><a href="#servicios" class="nav-link">Servicios</a></li>
+        <li><a href="#equipo" class="nav-link">Equipo</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&q=80"
+        alt="Arquitectura moderna patagónica" class="hero-img">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle reveal">Arquitectura &amp; Construcción</p>
+      <h1 class="hero-title reveal">
+        Arquitectura de autor<br>
+        <span class="accent">en la Patagonia</span>
+      </h1>
+      <p class="hero-description reveal">
+        Desde la Patagonia, creamos arquitectura que dialoga con el paisaje
+        y eleva la experiencia de habitar.
+      </p>
+      <a href="#proyectos" class="hero-cta reveal">Explorar proyectos</a>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== NOSOTROS ===================== -->
+  <section class="section section-nosotros" id="nosotros">
+    <div class="container">
+      <div class="section-grid nosotros-grid">
+        <div class="nosotros-image reveal">
+          <img src="https://images.unsplash.com/photo-1732735912048-3a167be9d7da?w=1400&q=90&auto=format"
+            alt="Interior moderno con vista a montañas patagónicas" loading="lazy">
+        </div>
+        <div class="nosotros-text">
+          <span class="section-label reveal">Sobre nosotros</span>
+          <h2 class="section-title reveal">
+            Una visión contemporánea<br>
+            <span class="accent">desde la Patagonia</span>
+          </h2>
+          <p class="section-body reveal">
+            Atria Arquitectura nace de la convicción de que la buena arquitectura
+            transforma vidas. Fundado en Trelew, Chubut, nuestro estudio combina
+            la rigurosidad técnica de la ingeniería con la sensibilidad creativa
+            del diseño arquitectónico.
+          </p>
+          <p class="section-body reveal">
+            Cada proyecto es una oportunidad para crear espacios que responden
+            al contexto patagónico — sus paisajes vastos, su luz única y su clima
+            desafiante — sin resignar elegancia ni funcionalidad.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROYECTOS ===================== -->
+  <section class="section section-proyectos" id="proyectos">
+    <div class="container">
+      <span class="section-label reveal">Portfolio</span>
+      <h2 class="section-title reveal">
+        Proyectos<br><span class="accent">seleccionados</span>
+      </h2>
+
+      <div class="proyectos-grid">
+        <!-- Proyecto destacado: Villa La Angostura (Carrusel) -->
+        <article class="proyecto-card featured reveal">
+          <div class="proyecto-img-wrap carousel-container">
+            <div class="carousel-track">
+              <img src="assets/villa-langostura.png"
+                alt="Edificio residencial en Villa La Angostura con vista a montañas" class="carousel-img active"
+                loading="lazy">
+              <img src="assets/villa-langostura2.png" alt="Interior moderno en Villa La Angostura" class="carousel-img"
+                loading="lazy">
+            </div>
+
+            <button class="carousel-btn prev-btn" aria-label="Imagen anterior">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button class="carousel-btn next-btn" aria-label="Siguiente imagen">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+          <div class="proyecto-info">
+            <span class="proyecto-cat">Residencial</span>
+            <h3 class="proyecto-name">Edificio Villa La Angostura</h3>
+            <p class="proyecto-loc">Villa La Angostura, Neuquén</p>
+          </div>
+        </article>
+
+        <!-- Proyecto 2 -->
+        <article class="proyecto-card reveal">
+          <div class="proyecto-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80"
+              alt="Residencia contemporánea" loading="lazy">
+          </div>
+          <div class="proyecto-info">
+            <span class="proyecto-cat">Residencial</span>
+            <h3 class="proyecto-name">Residencia Meseta</h3>
+            <p class="proyecto-loc">Rawson, Chubut</p>
+          </div>
+        </article>
+
+        <!-- Proyecto 3 -->
+        <article class="proyecto-card reveal">
+          <div class="proyecto-img-wrap">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80"
+              alt="Interior minimalista" loading="lazy">
+          </div>
+          <div class="proyecto-info">
+            <span class="proyecto-cat">Interiorismo</span>
+            <h3 class="proyecto-name">Loft Austral</h3>
+            <p class="proyecto-loc">Puerto Madryn, Chubut</p>
+          </div>
+        </article>
+
+        <!-- Proyecto 4 -->
+        <article class="proyecto-card tall reveal">
+          <div class="proyecto-img-wrap">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80"
+              alt="Arquitectura y paisaje" loading="lazy">
+          </div>
+          <div class="proyecto-info">
+            <span class="proyecto-cat">Residencial</span>
+            <h3 class="proyecto-name">Casa Estepa</h3>
+            <p class="proyecto-loc">Gaiman, Chubut</p>
+          </div>
+        </article>
+
+        <!-- Proyecto 5 -->
+        <article class="proyecto-card reveal">
+          <div class="proyecto-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=800&q=80"
+              alt="Edificio comercial moderno" loading="lazy">
+          </div>
+          <div class="proyecto-info">
+            <span class="proyecto-cat">Comercial</span>
+            <h3 class="proyecto-name">Edificio Confluencia</h3>
+            <p class="proyecto-loc">Trelew, Chubut</p>
+          </div>
+        </article>
+
+        <!-- Proyecto 6 -->
+        <article class="proyecto-card reveal">
+          <div class="proyecto-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80"
+              alt="Casa con vista panorámica" loading="lazy">
+          </div>
+          <div class="proyecto-info">
+            <span class="proyecto-cat">Residencial</span>
+            <h3 class="proyecto-name">Villa Horizonte</h3>
+            <p class="proyecto-loc">Playa Unión, Chubut</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICIOS ===================== -->
+  <section class="section section-servicios" id="servicios">
+    <div class="container">
+      <span class="section-label reveal">Lo que hacemos</span>
+      <h2 class="section-title reveal">
+        Nuestros<br><span class="accent">servicios</span>
+      </h2>
+
+      <div class="servicios-grid">
+        <div class="servicio-card reveal">
+          <span class="servicio-num">01</span>
+          <h3 class="servicio-name">Diseño Arquitectónico</h3>
+          <p class="servicio-desc">
+            Desarrollamos proyectos integrales desde la idea inicial hasta
+            la documentación ejecutiva. Cada diseño responde al sitio, al
+            programa y a la identidad de quien lo habita.
+          </p>
+          <div class="servicio-line"></div>
+        </div>
+
+        <div class="servicio-card reveal">
+          <span class="servicio-num">02</span>
+          <h3 class="servicio-name">Dirección de Obra</h3>
+          <p class="servicio-desc">
+            Acompañamos la materialización del proyecto con presencia en
+            obra, control de calidad, gestión de tiempos y coordinación
+            de gremios para garantizar resultados impecables.
+          </p>
+          <div class="servicio-line"></div>
+        </div>
+
+        <div class="servicio-card reveal">
+          <span class="servicio-num">03</span>
+          <h3 class="servicio-name">Consultoría</h3>
+          <p class="servicio-desc">
+            Brindamos asesoramiento técnico en factibilidad, normativa,
+            sustentabilidad y optimización de proyectos existentes.
+            Experiencia al servicio de decisiones informadas.
+          </p>
+          <div class="servicio-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EQUIPO ===================== -->
+  <section class="section section-equipo" id="equipo">
+    <div class="container">
+      <span class="section-label reveal">Quiénes somos</span>
+      <h2 class="section-title reveal">
+        Nuestro<br><span class="accent">equipo</span>
+      </h2>
+
+      <div class="equipo-grid">
+        <div class="equipo-card reveal">
+          <div class="equipo-img-wrap">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=80"
+              alt="Arq. Matías González Coria" loading="lazy">
+          </div>
+          <div class="equipo-info">
+            <h3 class="equipo-name">Matías González Coria</h3>
+            <span class="equipo-role">Arquitecto</span>
+            <p class="equipo-bio">
+              Con una mirada sensible al contexto y la materialidad, Matías lidera
+              el proceso creativo de cada proyecto. Su enfoque integra diseño
+              contemporáneo con la identidad del paisaje patagónico.
+            </p>
+          </div>
+        </div>
+
+        <div class="equipo-card reveal">
+          <div class="equipo-img-wrap">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80"
+              alt="Ing. Gustavo García Moreno" loading="lazy">
+          </div>
+          <div class="equipo-info">
+            <h3 class="equipo-name">Gustavo García Moreno</h3>
+            <span class="equipo-role">Ingeniero Civil</span>
+            <p class="equipo-bio">
+              Gustavo aporta la solidez técnica y estructural que cada obra
+              requiere. Su experiencia en dirección de obra asegura que cada
+              detalle constructivo se ejecute con precisión y excelencia.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACTO ===================== -->
+  <section class="section section-contacto" id="contacto">
+    <div class="container">
+      <div class="contacto-grid">
+        <div class="contacto-text">
+          <span class="section-label reveal">Contacto</span>
+          <h2 class="section-title reveal">
+            Hablemos de<br><span class="accent">tu proyecto</span>
+          </h2>
+          <p class="section-body reveal">
+            Cada gran proyecto comienza con una conversación. Contanos tu idea
+            y trabajemos juntos para hacerla realidad.
+          </p>
+
+          <div class="contacto-info-list reveal">
+            <div class="contacto-item">
+              <span class="contacto-item-label">Ubicación</span>
+              <span class="contacto-item-value">Trelew, Chubut, Patagonia Argentina</span>
+            </div>
+            <div class="contacto-item">
+              <span class="contacto-item-label">WhatsApp</span>
+              <a href="https://wa.me/542804567031?text=Hola%20Atria%2C%20me%20gustar%C3%ADa%20consultar%20sobre%20un%20proyecto%20de%20arquitectura.%20%C2%BFPodr%C3%ADamos%20coordinar%20una%20charla%3F"
+                class="contacto-item-value contacto-link" target="_blank" rel="noopener">
+                +54 280 456-7031
+              </a>
+            </div>
+            <div class="contacto-item">
+              <span class="contacto-item-label">Instagram</span>
+              <a href="https://instagram.com/atria.arquitectura" class="contacto-item-value contacto-link"
+                target="_blank" rel="noopener">
+                @atria.arquitectura
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contacto-cta reveal">
+          <a href="https://wa.me/542804567031?text=Hola%20Atria%2C%20me%20gustar%C3%ADa%20consultar%20sobre%20un%20proyecto%20de%20arquitectura.%20%C2%BFPodr%C3%ADamos%20coordinar%20una%20charla%3F"
+            class="btn-whatsapp" target="_blank" rel="noopener">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            Escribinos por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo-atria.jpg" alt="Atria Arquitectura" class="footer-logo-img">
+          <p class="footer-tagline">Arquitectura &amp; Construcción</p>
+        </div>
+        <div class="footer-links">
+          <a href="#nosotros">Nosotros</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+        <p class="footer-copy">&copy; 2025 Atria Arquitectura. Todos los derechos reservados.</p>
+      </div>
+    </div>
+    <!-- Botón Flotante WhatsApp -->
+    <a href="https://wa.me/542804567031?text=Hola%20Atria%2C%20me%20gustar%C3%ADa%20consultar%20sobre%20un%20proyecto%20de%20arquitectura."
+      class="floating-wa" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+      </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
